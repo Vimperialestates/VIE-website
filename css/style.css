@@ -1,0 +1,302 @@
+
+/* =================================
+   GENERAL STYLING
+================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'EB Garamond', serif;
+}
+
+body {
+  background-color: #354a2f;
+  overflow-x: hidden;
+  margin-left: 80px;
+}
+
+/* =================================
+   SPLASH SCREEN
+================================= */
+
+#splash {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background: url('../images/splash-bg.jpg') center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 99999;
+  animation: fadeOut 3s ease forwards;
+}
+
+#splash img {
+  width: 150px;
+  animation: pulse 3s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.2);
+  }
+}
+
+@keyframes fadeOut {
+  0% {
+    opacity: 1;
+  }
+  40% {
+    opacity: 1;
+    
+  }
+  100% {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+
+/* =================================
+   DESKTOP NAVIGATION
+================================= */
+
+.side-nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 80px;
+  height: 100vh;
+  background-color: #354a2f;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  z-index: 1000;
+  transition: width 0.3s ease;
+}
+
+.side-nav:hover {
+  width: 220px;
+}
+
+.side-nav .logo {
+  margin: 40px 0;
+}
+
+.side-nav .logo img {
+  width: 60px;
+  display: block;
+  transition: width 0.3s ease;
+}
+
+/* Desktop logo expansion */
+
+@media (hover: hover) and (pointer: fine) and (min-width: 769px) {
+
+  .side-nav:hover .logo img,
+  .side-nav:focus-within .logo img {
+    width: 140px;
+  }
+
+}
+
+/* HAMBURGER */
+
+.hamburger {
+  display: block;
+  font-size: 28px;
+  color: #f5f5d5;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* DESKTOP MENU */
+
+.side-menu {
+  list-style: none;
+  padding: 0;
+  width: 100%;
+  display: none;
+  flex-direction: column;
+  margin-top: 25px;
+}
+
+.side-nav:hover .side-menu {
+  display: flex;
+}
+
+.side-menu li {
+  margin: 15px 0;
+  text-align: center;
+}
+
+.side-menu li a {
+  color: #f5f5d5;
+  text-decoration: none;
+  font-weight: bold;
+  display: block;
+  padding: 10px;
+}
+
+.side-menu li a:hover {
+  background-color: black;
+}
+
+/* =================================
+   MOBILE NAVIGATION
+================================= */
+
+@media (max-width: 768px) {
+
+  /* TOP NAVIGATION BAR */
+
+  .side-nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 75px;
+
+    background-color: #354a2f;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0 20px;
+
+    transition: none;
+    z-index: 9999;
+  }
+
+  /* REMOVE DESKTOP HOVER EFFECT */
+
+  .side-nav:hover {
+    width: 100%;
+  }
+
+  /* LOGO LEFT */
+
+  .side-nav .logo {
+    margin: 0;
+  }
+
+  .side-nav .logo img {
+    width: 60px;
+    height: auto;
+  }
+
+  /* HAMBURGER RIGHT */
+
+  .hamburger {
+    display: block;
+    margin: 0;
+    padding: 10px;
+    font-size: 27px;
+    color: #f5f5d5;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+  }
+
+  /* MOBILE MENU */
+
+  .side-menu {
+    position: absolute;
+    top: 75px;
+    left: 0;
+
+    width: 100%;
+
+    display: none;
+    flex-direction: column;
+    align-items: center;
+
+    margin: 0;
+    padding: 15px 0;
+
+    background-color: #354a2f;
+
+    box-shadow: 0 8px 12px rgba(0,0,0,0.15);
+  }
+
+  /* OPEN MENU ONLY WHEN CLICKED */
+
+  .side-nav.open .side-menu {
+    display: flex;
+  }
+
+  /* REMOVE HOVER MENU ON MOBILE */
+
+  .side-nav:hover .side-menu {
+    display: none;
+  }
+
+  .side-nav.open:hover .side-menu {
+    display: flex;
+  }
+
+  .side-menu li {
+    width: 100%;
+    margin: 8px 0;
+    text-align: center;
+  }
+
+  .side-menu li a {
+    color: #f5f5d5;
+    font-size: 16px;
+    padding: 12px;
+  }
+
+  /* BODY STARTS BELOW NAVBAR */
+
+  body {
+    margin-left: 0;
+    padding-top: 75px;
+  }
+
+}
+
+/* =================================
+   FOOTER
+================================= */
+
+footer {
+  bottom: 0;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  width: 100%;
+  text-align: center;
+  font-size: 14px;
+  color: #f5f5d5;
+  background-color: transparent;
+}
+
+footer .social-icons {
+  margin-bottom: 8px;
+}
+
+footer .social-icons a {
+  color: #f5f5d5;
+  margin: 0 10px;
+  font-size: 18px;
+  transition: color 0.3s;
+}
+
+footer .social-icons a:hover {
+  color: #FFD700;
+}
+
+.highlight {
+  color: #FFD700;
+}

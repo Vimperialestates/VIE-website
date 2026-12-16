@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Projects | V.imperial estates</title>
+  <meta name="description" content="Ongoing, completed and upcoming projects by V.imperial estates.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Order matters: reset first, your site styles next, nav + projects last so they win -->
+  <link rel="stylesheet" href="../css/reset.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/nav.css">
+  <link rel="stylesheet" href="../css/projects.css">
+</head>
+<body>
+
+  <!-- ========== Nav Bar ========== -->
+  <nav class="side-nav" aria-label="Main navigation">
+    <div class="logo">
+      <a href="../index.html"><img src="../images/logo.png" alt="V. Imperial Estates, go to home page"></a>
+    </div>
+
+     <div class="hamburger" onclick="toggleSideMenu()">☰</div>
+
+    <ul class="side-menu" id="sideMenu">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="../pages/projects.html"aria-current="page">Projects</a></li>
+      <li><a href="../pages/philosophy.html" >Philosophy</a></li>
+      <li><a href="../pages/services.html">About Us</a></li>
+      <li><a href="../pages/contact.html">Contact</a></li>
+      
+    </ul>
+  </nav> 
+
+  <div class="page"><!-- same wrapper as your Philosophy / Services pages -->
+
+   
+    <div class="pj-page">
+
+      <header class="pj-head">
+        <p class="pj-eyebrow">Our work</p>
+        <h1 class="pj-title" aria-label="Projects"><span>P</span><span>r</span><span>o</span><span>j</span><span>e</span><span>c</span><span>t</span><span>s</span></h1>
+        <p class="pj-lead">Select any project to see its full details.</p>
+      </header>
+
+      <div class="pj-layout">
+        <!-- Filters (left on desktop, scrolling chips on mobile) -->
+        <nav class="pj-filter" aria-label="Filter projects">
+          <span class="pj-bar" aria-hidden="true"></span>
+          <button type="button" class="on" data-f="all">All <sup data-count="all">0</sup></button>
+          <button type="button" data-f="ongoing">Ongoing <sup data-count="ongoing">0</sup></button>
+          <button type="button" data-f="completed">Completed <sup data-count="completed">0</sup></button>
+          <button type="button" data-f="upcoming">Upcoming <sup data-count="upcoming">0</sup></button>
+        </nav>
+
+        <!-- Tiles are built by js/projects.js from the PROJECTS list -->
+        <section class="pj-grid" id="pjGrid" aria-live="polite"></section>
+      </div>
+
+      <!-- Detail window -->
+      <div class="pj-modal" id="pjModal" role="dialog" aria-modal="true" aria-labelledby="pjmTitle" hidden>
+        <div class="pj-back" data-close></div>
+        <article class="pj-panel">
+          <button type="button" class="pj-x" data-close aria-label="Close">&times;</button>
+          <button type="button" class="pj-nav pj-prev" aria-label="Previous project">&#8592;</button>
+          <button type="button" class="pj-nav pj-next" aria-label="Next project">&#8594;</button>
+          <div class="pj-media"><img id="pjmImg" alt=""><span class="pj-pill" id="pjmPill"></span></div>
+          <div class="pj-info">
+            <p class="pj-kicker" id="pjmKicker"></p>
+            <h2 id="pjmTitle"></h2>
+            <p class="pj-desc" id="pjmDesc"></p>
+            <div class="pj-prog" id="pjmProg"><div class="pj-prog-top"><span id="pjmProgLabel"></span><b id="pjmProgVal"></b></div><div class="pj-track"><i id="pjmBar"></i></div></div>
+            <dl class="pj-facts" id="pjmFacts"></dl>
+            <ul class="pj-tags" id="pjmTags"></ul>
+          </div>
+        </article>
+      </div>
+
+    </div>
+  </div>
+
+ <footer class="footer-home">
+
+    <div class="social-icons">
+      <a href="https://www.facebook.com/profile.php?id=61595222849785">
+        <i class="fab fa-facebook"></i>
+      </a>
+
+      <a href="https://www.instagram.com/v.imperialestates?dmpr=c3NsOTBuNzd6eWpt">
+        <i class="fab fa-instagram"></i>
+      </a>
+
+      <a href="https://www.linkedin.com/company/v-imperial-estates/?viewAsMember=true">
+        <i class="fab fa-linkedin"></i>
+      </a>
+    </div>
+
+    <p>
+      Copyright © 2025 |
+      <span class="highlight">V.Imperial Estates</span>
+    </p>
+
+  </footer>
+
+  <script src="../js/nav.js"></script>
+  <script src="../js/projects.js"></script>
+</body>
+</html>
