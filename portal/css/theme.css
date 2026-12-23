@@ -1,0 +1,13 @@
+/* ===== CHANGE YOUR COLOURS AND FONTS HERE ONLY =====
+   Replace these values with the ones used on the main website. */
+:root {
+  --brand: #14213d;        /* main dark colour */
+  --accent: #b08d57;       /* buttons / highlights */
+  --bg: #f7f5f1;           /* page background */
+  --card: #ffffff;
+  --text: #1c1c1c;
+  --muted: #6b6b6b;
+  --line: #e4ded3;
+  --font-head: Georgia, "Times New Roman", serif;
+  --font-body: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
