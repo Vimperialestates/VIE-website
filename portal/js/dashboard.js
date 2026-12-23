@@ -2,12 +2,15 @@ let me, radius = 150;
 const msg = $('#msg');
 
 function getLocation() {
-  return new Promise((resolve, reject) => {
-    if (!navigator.geolocation) return reject(new Error('This device has no location support'));
-    navigator.geolocation.getCurrentPosition((p) => resolve(p.coords),
-      () => reject(new Error('Please allow location access, then try again')),
-      { enableHighAccuracy: true, timeout: 15000, maximumAge: 0 });
-  });
+  const read = (options) => new Promise((ok, no) => navigator.geolocation.getCurrentPosition((p) => ok(p.coords), no, options));
+  if (!navigator.geolocation) return Promise.reject(new Error('This device has no location support'));
+  return read({ enableHighAccuracy: true, timeout: 15000, maximumAge: 0 })
+    .catch((e) => e.code === 1 ? Promise.reject(e) : read({ enableHighAccuracy: false, timeout: 20000, maximumAge: 60000 }))
+    .catch((e) => {
+      throw new Error(e.code === 1 ? 'Location is blocked. Allow it in your browser and device settings.'
+        : e.code === 2 ? 'Your device could not find its position. Turn on Location and Wi-Fi.'
+        : 'Finding your location took too long. Please try again.');
+    });
 }
 
 async function clock(fn) {
