@@ -1,0 +1,3 @@
+# The function checks the login token and admin role itself.
+[functions.admin-users]
+verify_jwt = false
