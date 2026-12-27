@@ -22,13 +22,13 @@
 
   var LEADERS = [
     {
-      name:  'CEO Name',
+      name:  'Vishal Chand',
       role:  'Chief Executive Officer',
       short: 'CEO',                                 // used in "Message from the CEO"
       img:   'ceo.svg',
       message: [                                    // one string per paragraph
-        'Welcome to V.imperial estates. This is a placeholder for your message: write a few sentences about the vision of the company and what clients can expect from working with you.',
-        'Keep it personal and short. Two or three paragraphs read best.'
+        'At V.IMPERIAL ESTATE, our vision is to build beyond expectations, create meaningful experiences, and shape spaces that inspire generations. Through excellence, integrity, and innovation, we strive to leave a lasting legacy.',
+        'Together, we build the future.'
       ]
     }
     /* ---- ADD MORE LEADERS HERE, e.g. (remove the comment marks) ----
