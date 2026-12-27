@@ -50,8 +50,8 @@
   ];
 
   var TEAM = [
-    { name:'Team Member 01', role:'Designer',    dept:'Design',  img:'./images/team/smriti.png' },
-    { name:'Team Member 02', role:'Marketing,   dept:'Design',    img:'./images/team/sanam.png' },
+    { name:'Smriti Rai', role:'Designer',    dept:'Design',  img:'./images/team/smriti.png' },
+    { name:'Sanam Rai', role:'Marketing,   dept:'Design',    img:'./images/team/sanam.png' },
     { name:'Team Member 03', role:'Site Engineer',      dept:'Projects',  img:'m3.svg' },
     { name:'Team Member 04', role:'Interior Designer',  dept:'Design',    img:'m4.svg' },
     { name:'Team Member 05', role:'Sales Manager',      dept:'Business',  img:'m5.svg' },
