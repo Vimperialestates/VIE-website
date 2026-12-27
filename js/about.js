@@ -50,7 +50,8 @@
   ];
 
   var TEAM = [
-  
+    { name:'Team Member 01', role:'Project Manager',    dept:'Projects',  img:'m1.svg' },
+    { name:'Team Member 02', role:'Senior Architect',   dept:'Design',    img:'m2.svg' },
     { name:'Team Member 03', role:'Site Engineer',      dept:'Projects',  img:'m3.svg' },
     { name:'Team Member 04', role:'Interior Designer',  dept:'Design',    img:'m4.svg' },
     { name:'Team Member 05', role:'Sales Manager',      dept:'Business',  img:'m5.svg' },
