@@ -1,6 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
   <url>
     <loc>https://vimperialestates.com.np/</loc>
   </url>
+
+  <url>
+    <loc>https://vimperialestates.com.np/pages/aboutus.html</loc>
+  </url>
+
+  <url>
+    <loc>https://vimperialestates.com.np/pages/services.html</loc>
+  </url>
+
+  <url>
+    <loc>https://vimperialestates.com.np/pages/contact.html</loc>
+  </url>
+
 </urlset>
