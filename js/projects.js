@@ -17,8 +17,7 @@
       desc:'Low-rise homes grouped around shared courtyards and mature trees, planned for community living.', tags:['Residential','Community','Landscape'] },
     { id:'p06', status:'upcoming',  wide:true,  img:'../images/p06.svg', title:'Cafe',       type:'Cafe and Resturant',  location:'Kathmandu',  size:'28,00 sq ft', timeline:'Launching 2027', launch:'2027',
       desc:'A contemporary café designed with a warm and inviting atmosphere, featuring thoughtfully curated interiors, comfortable seating, and elegant details that create a welcoming space for connection and relaxation. Currently in design and approvals.', tags:['Coffee','Food','Parking'] },
-    { id:'p07', status:'completed', wide:false, img:'../images/p07.svg', title:'Central Offices',     type:'Office Building',     location:'Kathmandu',  size:'31,000 sq ft', timeline:'2022 – 2023', handover:'2023',
-      desc:'Efficient, light-filled workspaces behind a calm, gridded façade.', tags:['Commercial','Offices'] },
+   
     
 
   ];
