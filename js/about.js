@@ -25,7 +25,7 @@
       name:  'Vishal Chand',
       role:  'Chief Executive Officer',
       short: 'CEO',                                 // used in "Message from the CEO"
-      img:   'ceo.svg',
+      img:   'Vishal.png',
       message: [                                    // one string per paragraph
         'At V.IMPERIAL ESTATE, our vision is to build beyond expectations, create meaningful experiences, and shape spaces that inspire generations. Through excellence, integrity, and innovation, we strive to leave a lasting legacy.',
         'Together, we build the future.'
@@ -51,10 +51,10 @@
 
   var TEAM = [
     { name:'Smriti Rai', role:'Marketing Officer',    dept:'Marketing',  img:'smriti.png' },
-    { name:'Nirmal Bohora', role:'Site Supervisor',   dept:'Projects',    img:'m2.svg' },
-    { name:'Sanam Rai', role:'Marketing Associate',      dept:'Marketing',  img:'sanam.png' },
-    { name:'Team Member 04', role:'Interior Designer',  dept:'Projects',    img:'m4.svg' },
-    { name:'Team Member 05', role:'Sales Manager',      dept:'Business',  img:'m5.svg' },
+    { name:'Nirmal Bohora', role:'Site Supervisor',   dept:'Projects',    img:'Nirmal.png' },
+    { name:'Sanam Rai', role:'Marketing Associate',      dept:'Marketing',  img:'Sanam.png' },
+    { name:'Team Member 04', role:'Project Manager',  dept:'Projects',    img:'m4.svg' },
+    { name:'Team Member 05', role:'Project Manager',      dept:'Projects',  img:'m5.svg' },
     { name:'Team Member 06', role:'Accounts Officer',   dept:'Business',  img:'m6.svg' }
     /* add people here:  ,{ name:'Full Name', role:'Position', dept:'Design', img:'file.jpg' } */
   ];
