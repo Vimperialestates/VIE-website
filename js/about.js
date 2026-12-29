@@ -51,7 +51,7 @@
 
   var TEAM = [
     { name:'Smriti Rai', role:'Marketing Officer',    dept:'Marketing',  img:'smriti.png' },
-    { name:'Nirmal Bohora', role:'Site Supervisor',   dept:'Projects',    img:'Nirmal.png' },
+    { name:'Nirmal Bohora', role:'Site Supervisor',   dept:'Projects',    img:'nirmal.png' },
     { name:'Sanam Rai', role:'Marketing Associate',      dept:'Marketing',  img:'Sanam.png' },
     { name:'Team Member 04', role:'Project Manager',  dept:'Projects',    img:'m4.svg' },
     { name:'Team Member 05', role:'Project Manager',      dept:'Projects',  img:'m5.svg' },
