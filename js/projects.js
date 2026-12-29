@@ -9,13 +9,13 @@
   var PROJECTS = [
     { id:'p01', status:'ongoing',   wide:false, img:'../images/academy.png', title:'Chaulani Academy',  type:'Sports Academy',   location:'Dhangadhi',  size:'42,000 sq ft', timeline:'2025 – 2027', progress:72,
       desc:'A modern sports academy designed to nurture athletic talent, featuring dedicated training facilities, professional coaching spaces, and dynamic recreational areas that inspire performance, discipline, and teamwork.', tags:['Swimming Pool','Footsal','Cricket'] },
-    { id:'p03', status:'upcoming', wide:false, img:'../images/hotel.png', title:'Sathi Hotel',       type:'Hospitality',         location:'Dhangadhi',    size:'38,000 sq ft', timeline:'2027 – 2029', launch:'2029',
+    { id:'p02', status:'upcoming', wide:false, img:'../images/hotel.png', title:'Sathi Hotel',       type:'Hospitality',         location:'Dhangadhi',    size:'38,000 sq ft', timeline:'2027 – 2029', launch:'2029',
       desc:'A contemporary hotel designed to deliver a refined hospitality experience, featuring elegant interiors, thoughtfully planned spaces, and premium amenities that blend comfort, luxury, and timeless architectural appeal.', tags:['Hospitality','Hotel','Commercial'] },
-    { id:'p02', status:'ongoing',   wide:false, img:'../images/house.png', title:'Home',    type:'Private Residence',       location:'Dhungebazar',   size:'1200 sq ft',    timeline:'2025 – 2026', progress:80,
+    { id:'p03', status:'ongoing',   wide:false, img:'../images/house.png', title:'Home',    type:'Private Residence',       location:'Dhungebazar',   size:'1200 sq ft',    timeline:'2025 – 2026', progress:80,
       desc:'A contemporary private residence designed with thoughtful architecture, spacious interiors, and elegant detailing, creating a perfect balance of comfort, functionality, and timeless living.', tags:['3 storey','Parking','Landscape'] },
-    { id:'p04', status:'ongoing', wide:true,  img:'../images/office.png', title:'Government Office',type:'Office Building',     location:'Baitadi',  size:'2.5 acres',    timeline:'2026 – 2027', handover:'2027',
-      desc:'Low-rise homes grouped around shared courtyards and mature trees, planned for community living.', tags:['Residential','Community','Landscape'] },
-    { id:'p06', status:'upcoming',  wide:true,  img:'../images/cafe.png', title:'Cafe',       type:'Cafe and Resturant',  location:'Kathmandu',  size:'28,00 sq ft', timeline:'Launching 2027', launch:'2027',
+    { id:'p04', status:'ongoing', wide:true,  img:'../images/office.png', title:'District Police Office',type:'Office Building',     location:'Baitadi',  size:'2.5 acres',    timeline:'2026 – 2027', handover:'2027',
+      desc:'A modern institutional facility designed to support policing, public service delivery, and community safety through functional planning and durable construction.', tags:['Government','Office'] },
+    { id:'p05', status:'upcoming',  wide:true,  img:'../images/cafe.png', title:'Cafe',       type:'Cafe and Resturant',  location:'Kathmandu',  size:'28,00 sq ft', timeline:'Launching 2027', launch:'2027',
       desc:'A contemporary café designed with a warm and inviting atmosphere, featuring thoughtfully curated interiors, comfortable seating, and elegant details that create a welcoming space for connection and relaxation. Currently in design and approvals.', tags:['Coffee','Food','Parking'] },
    
     
